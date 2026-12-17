@@ -4,7 +4,7 @@ I'm a Frontend developer with experience in Angular 21 and 22, .Net Core 10 C#
 <br/>
 
 ## What I'm up to
-- 🗂️ I developed a hotel app with react, nextjs and tailwindcss.
+- 🗂️ Developed a hotel application using React, Next.js, and Tailwind CSS.
 - 🌱 I’m currently working at SUNEDU.
 - 💞️ I’m looking to collaborate on innovative projects.
 - 📫 How to reach me jnxcastro@gmail.com
